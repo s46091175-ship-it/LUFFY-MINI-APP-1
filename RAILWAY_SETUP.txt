@@ -1,0 +1,34 @@
+LUFFY Mini App — Railway host (step by step)
+============================================
+
+1) GitHub pe naya repo banao (example: luffy-miniapp)
+2) Is folder ki saari files push karo:
+     server.py
+     requirements.txt
+     Procfile
+     runtime.txt
+     miniapp/index.html
+     miniapp/app.js
+     miniapp/styles.css
+
+3) Railway.app → Login (GitHub se)
+4) New Project → Deploy from GitHub repo
+5) Service banne ke baad:
+   - Settings → Networking → Generate Domain
+   - URL milegi jaise: https://luffy-miniapp-production.up.railway.app
+
+6) Bot (LUFFYxPro.py) me set karo:
+   MINIAPP_URL = "https://luffy-miniapp-production.up.railway.app"
+   MINIAPP_API = "https://luffy-miniapp-production.up.railway.app"
+
+7) Bot restart / redeploy
+
+Test browser me:
+   https://YOUR-RAILWAY-DOMAIN/index.html
+
+Phir Telegram me:
+   /playgame → Tic Tac Toe → @user → Accept → Open Mini App
+
+NOTE:
+- Railway free plan so skta hai sleep; pehli request slow ho sakti hai.
+- Bot alag service pe chal sakta hai (LUFFYxPro.py) — Mini App alag service.
